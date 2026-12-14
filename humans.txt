@@ -1,0 +1,22 @@
+/* TEAM */
+Author: Matteo Pisani (@xonoxitron)
+Role: Cybersecurity Engineer
+Site: https://matteopisani.com/
+GitHub: https://github.com/xonoxitron
+LinkedIn: https://www.linkedin.com/in/matteopisani
+Medium: https://medium.com/@matteo.pisani.91
+X: https://x.com/MatteoPisani91
+
+/* SPECIALIZATIONS */
+0x01: AI Security Research
+0x02: Offensive Security
+0x03: Reversing & Hardware
+0x04: Cryptography (ZKP, Quantum-Proof Cryptography & hybrid schemes)
+
+/* SITE */
+Architecture: Single-file zero-framework site (1 initial HTTP request)
+Standards: HTML5, CSS3, ES2022, Wikidata-linked Schema.org JSON-LD, llms.txt, llms-full.txt
+Security: Strict SHA-256 CSP, hardened host-bound RC4-drop256 + SHA-256 seal, zero trackers, zero third-party scripts
+Typography: DotGothic16 (SIL OFL 1.1, /OFL-DotGothic16.txt) + system monospace
+Trace: DevTools -> window.__0x (Torus -> Cubic ZKP R1CS -> Post-Quantum Ring-LWE)
+Motto: "SECURITY THROUGH CHAOS"
